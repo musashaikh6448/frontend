@@ -1,8 +1,6 @@
 import axios from 'axios';
 
-const API_BASE_URL = (
-  import.meta.env.VITE_API_BASE_URL || 'https://backend-taupe-three-10.vercel.app/api'
-).replace(/\/+$/, '');
+const API_BASE_URL = (import.meta.env.VITE_API_BASE_URL || '/api').replace(/\/+$/, '');
 export const TOKEN_STORAGE_KEY = 'sms_auth_token';
 
 const api = axios.create({
