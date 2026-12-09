@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const API_BASE_URL = (
-  import.meta.env.VITE_API_BASE_URL || 'https://backend-neon-eta-87.vercel.app/api'
+  import.meta.env.VITE_API_BASE_URL || 'https://backend-taupe-three-10.vercel.app/api'
 ).replace(/\/+$/, '');
 export const TOKEN_STORAGE_KEY = 'sms_auth_token';
 
