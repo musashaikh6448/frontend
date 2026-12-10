@@ -100,7 +100,7 @@ function StudentForm({
     if (!validate()) return;
 
     onSubmit({
-      fullName: formData.fullName.trim(),
+      name: formData.fullName.trim(),
       email: formData.email.trim(),
       mobile: formData.mobile.trim(),
       gender: formData.gender,

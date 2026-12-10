@@ -70,7 +70,7 @@ function Register() {
 
     try {
       await register({
-        fullName: formData.fullName.trim(),
+        name: formData.fullName.trim(),
         email: formData.email.trim(),
         password: formData.password,
       });
