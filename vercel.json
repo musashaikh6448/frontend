@@ -6,7 +6,7 @@
   "rewrites": [
     {
       "source": "/api/(.*)",
-      "destination": "https://backend-taupe-three-10.vercel.app/api/$1"
+      "destination": "https://backend-4c1k4kux3-musashaikh6448s-projects.vercel.app/api/$1"
     },
     {
       "source": "/(.*)",
